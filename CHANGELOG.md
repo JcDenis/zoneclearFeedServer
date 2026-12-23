@@ -1,3 +1,7 @@
+zoneclearFeedServer 2026.12.23
+===========================================================
+* [lang] Fix typos in French translation (#8)
+
 zoneclearFeedServer 2026.11.23
 ===========================================================
 * [new] Feeds for an AI assistant connected with ClaudetteMcp (list_feeds, set_feed)
