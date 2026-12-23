@@ -22,7 +22,7 @@ Depuis **Plugins**, ouvrez l'extension puis cliquez sur **Configurer le plugin**
 * **Activer le plugin** : tant que la case n'est pas cochée, rien n'est importé.
 * **Status des nouveaux billets** : « Non publié » (vous validez à la main) ou « Publié ».
 * **Propriétaire des billets créés par le serveur de flux** : l'utilisateur auquel sont rattachés les billets importés.
-* **Comment tranformer la casse des mots-clés importés** : garder la casse de la source, premier caractère en majuscule, tout en minuscule ou tout en majuscule.
+* **Comment transformer la casse des mots-clés importés** : garder la casse de la source, premier caractère en majuscule, tout en minuscule ou tout en majuscule.
 * **Mettre à jour les flux depuis la partie publique** : *Désactiver*, *Avant l'affichage*, *Après l'affichage* ou *À travers Ajax*. Avec Ajax, le thème doit appeler le behavior `publicHeadContent`.
 * **Nombre de flux mis à jour à la fois** : laissez 1, une valeur élevée peut dépasser le temps d'exécution du serveur.
 * **Garder actif les flux vides** : sinon un flux qui ne renvoie rien est désactivé.
@@ -42,7 +42,7 @@ Les champs en gras sont obligatoires.
 
 * **Nom** de la source, **Propriétaire** (l'auteur affiché pour les billets de ce flux), **URL du site** et **URL du flux**.
 * **Description** de la source (affichée sur la page publique des sources) et **Mots-clés** (ajoutés aux billets importés).
-* **Identifiant Twiiter ou Identi.ca** : facultatif.
+* **Identifiant Twitter ou Identi.ca** : facultatif.
 * **Catégorie** : la catégorie de votre blog qui reçoit les billets.
 * **État** : « Activé » ou « Désactivé » (un flux désactivé n'est pas mis à jour automatiquement).
 * **Mise à jour** : toutes les heures, toutes les deux heures, deux fois par jour, chaque jour, tous les deux jours ou chaque semaine.
@@ -78,7 +78,7 @@ Cochez des flux, choisissez une action puis cliquez sur **ok**.
 
 ![Actions sur les flux](img/actions-flux.png)
 
-* **Changer la catégorie** et **Changer l'interval de mise à jour**.
+* **Changer la catégorie** et **Changer l'intervalle de mise à jour**.
 * **Désactiver** ou **Activer la mise à jour du flux**.
 * **Remettre à zéro le chronomètre de mise à jour** : le flux sera relu à la prochaine occasion.
 * **Mettre à jour (vérifier) le flux**.

@@ -40,7 +40,7 @@ msgstr "Un nouveau flux nommé \"%s\" pointant vers \"%s\" a été ajouté par \
 
 #: src/ActivityReportActions.php:83
 msgid "Feed status"
-msgstr "Satut de flux"
+msgstr "Statut de flux"
 
 #: src/ActivityReportActions.php:84
 msgid "Feed named \"%s\" point to \"%s\" has been set to \"%s\""
@@ -176,7 +176,7 @@ msgstr "À travers Ajax"
 
 #: src/Config.php:68
 msgid "Configuration has been successfully updated."
-msgstr "La configuration a été mise à jour avec succés."
+msgstr "La configuration a été mise à jour avec succès."
 
 #: src/Config.php:100
 msgid "Dotclear cache is not writable or not well configured!"
@@ -200,7 +200,7 @@ msgstr "Propriétaire des billets créés par le serveur de flux :"
 
 #: src/Config.php:173
 msgid "How to transform imported tags:"
-msgstr "Comment tranformer la casse des mots-clés importés :"
+msgstr "Comment transformer la casse des mots-clés importés :"
 
 #: src/Config.php:185
 msgid "Update feeds on public side:"
@@ -240,7 +240,7 @@ msgstr "Actions sur les flux"
 
 #: src/FeedsDefaultActions.php:49
 msgid "Change update interval"
-msgstr "Changer l'interval de mise à jour"
+msgstr "Changer l'intervalle de mise à jour"
 
 #: src/FeedsDefaultActions.php:53
 msgid "Disable feed update"
@@ -389,7 +389,7 @@ msgstr "Impossible de sauvegarder le flux."
 
 #: src/ManageFeed.php:108
 msgid "Feed successfully created."
-msgstr "Flux créé avec succcès."
+msgstr "Flux créé avec succès."
 
 #: src/ManageFeed.php:211
 msgid "Edit feed"
@@ -413,7 +413,7 @@ msgstr "URL du site :"
 
 #: src/ManageFeed.php:321
 msgid "Tweeter or Identica ident:"
-msgstr "Identifiant Twiiter ou Identi.ca :"
+msgstr "Identifiant Twitter ou Identi.ca :"
 
 #: src/ManageFeed.php:333
 msgid "Local settings"
